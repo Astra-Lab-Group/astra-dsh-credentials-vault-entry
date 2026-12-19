@@ -1,7 +1,7 @@
 {
   "name": "astra-dsh-credentials-vault-entry",
   "description": "Composition entry: local credential layers behind a vault chain",
-  "version": "0.1.0-alpha.1",
+  "version": "0.1.0-alpha.2",
   "type": "module",
   "main": "lib/index.js",
   "types": "lib/types/index.d.ts",
