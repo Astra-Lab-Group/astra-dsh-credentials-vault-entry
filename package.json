@@ -41,9 +41,9 @@
   "peerDependencies": {
     "@deepseek-ai/cordis": "^4.1.0",
     "@deepseek-ai/dsh-launch-environment": "0.2.2-rc.3",
-    "astra-dsh-credentials": "file:../astra-dsh-credentials",
-    "astra-dsh-credentials-local": "file:../astra-dsh-credentials-local",
-    "@astra-lab-group/astra-dsh-vault-keepassxc": "file:../astra-dsh-vault-keepassxc"
+    "astra-dsh-credentials": "0.1.0-alpha.3",
+    "astra-dsh-credentials-local": "0.1.0-alpha.3",
+    "@astra-lab-group/astra-dsh-vault-keepassxc": "0.1.0-alpha.7"
   },
   "dependencies": {
     "@deepseek-ai/schemastery": "3.19.0"
@@ -52,10 +52,10 @@
     "@deepseek-ai/cordis": "^4.1.0",
     "@deepseek-ai/dsh-launch-environment": "0.2.2-rc.3",
     "@types/node": "^24.0.0",
-    "astra-dsh-credentials": "file:../astra-dsh-credentials",
-    "astra-dsh-credentials-local": "file:../astra-dsh-credentials-local",
+    "astra-dsh-credentials": "0.1.0-alpha.3",
+    "astra-dsh-credentials-local": "0.1.0-alpha.3",
     "typescript": "5.9.3",
     "vitest": "3.2.4",
-    "@astra-lab-group/astra-dsh-vault-keepassxc": "file:../astra-dsh-vault-keepassxc"
+    "@astra-lab-group/astra-dsh-vault-keepassxc": "0.1.0-alpha.7"
   }
 }
