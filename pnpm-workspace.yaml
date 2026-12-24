@@ -5,6 +5,8 @@ allowBuilds:
   esbuild: true
 
 minimumReleaseAgeExclude:
-  - astra-dsh-credentials@0.1.0-alpha.2
+  - astra-dsh-credentials@0.1.0-alpha.2 || 0.1.0-alpha.3
   - astra-dsh-credentials-keepassxc@0.1.0-alpha.2
-  - astra-dsh-credentials-local@0.1.0-alpha.2
+  - astra-dsh-credentials-local@0.1.0-alpha.2 || 0.1.0-alpha.3
+  - '@astra-lab-group/astra-dsh-vault-keepassxc@0.1.0-alpha.7'
+  - '@astra-lab-group/astra-dsh-vault@0.1.0-alpha.1'

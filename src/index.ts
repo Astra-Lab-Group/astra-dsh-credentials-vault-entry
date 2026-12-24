@@ -22,7 +22,7 @@ import {
   type LaunchEnvironmentLike,
   type LoggerLike,
 } from 'astra-dsh-credentials-local'
-import KeepassxcVaultBackend from 'astra-dsh-credentials-keepassxc'
+import KeepassxcVaultBackend from '@astra-lab-group/astra-dsh-vault-keepassxc'
 
 export const name = 'credentials-vault-entry'
 
@@ -88,17 +88,17 @@ export function apply(ctx: Context, config: Config): void {
     },
   })
 
-  const vault =
+  const vault: VaultBackend | undefined =
     config.vault === undefined
       ? undefined
-      : (new KeepassxcVaultBackend({
+      : new KeepassxcVaultBackend({
         database: config.vault.database,
         ...(config.vault.passwordEnv === undefined
           ? {}
           : { passwordEnv: config.vault.passwordEnv }),
         group: config.vault.group,
         ...(config.vault.map === undefined ? {} : { map: config.vault.map }),
-      }) as unknown as VaultBackend)
+      })
 
   const delegate = source as unknown as CredentialDelegate
   mounted.chain = new ChainedCredentialProvider(ctx, delegate, vault, (backendId, ref, error) => {
