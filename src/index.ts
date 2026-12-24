@@ -22,7 +22,7 @@ import {
   type LaunchEnvironmentLike,
   type LoggerLike,
 } from 'astra-dsh-credentials-local'
-import KeepassxcVaultBackend from 'astra-dsh-credentials-keepassxc'
+import KeepassxcVaultBackend from '@astra-lab-group/astra-dsh-vault-keepassxc'
 
 export const name = 'credentials-vault-entry'
 
