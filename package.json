@@ -1,7 +1,7 @@
 {
   "name": "astra-dsh-credentials-vault-entry",
   "description": "Composition entry: local credential layers behind a vault chain",
-  "version": "0.1.0-alpha.2",
+  "version": "0.1.0-alpha.3",
   "type": "module",
   "main": "lib/index.js",
   "types": "lib/types/index.d.ts",
@@ -41,9 +41,9 @@
   "peerDependencies": {
     "@deepseek-ai/cordis": "^4.1.0",
     "@deepseek-ai/dsh-launch-environment": "0.2.2-rc.3",
-    "astra-dsh-credentials": "0.1.0-alpha.3",
-    "astra-dsh-credentials-local": "0.1.0-alpha.3",
-    "@astra-lab-group/astra-dsh-vault-keepassxc": "0.1.0-alpha.7"
+    "astra-dsh-credentials": "^0.1.0-alpha.3",
+    "astra-dsh-credentials-local": "^0.1.0-alpha.3",
+    "@astra-lab-group/astra-dsh-vault-keepassxc": "^0.1.0-alpha.7"
   },
   "dependencies": {
     "@deepseek-ai/schemastery": "3.19.0"
