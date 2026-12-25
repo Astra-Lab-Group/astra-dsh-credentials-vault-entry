@@ -4,6 +4,16 @@ All notable changes to this package are recorded here. The format follows
 [Keep a Changelog](https://keepachangelog.com/), and versions follow
 [Semantic Versioning](https://semver.org/).
 
+## [0.1.0-alpha.3] — 2026-12-25
+
+### Changed
+
+- The published `0.1.0-alpha.2` predates the rename and still names the old
+  `astra-dsh-credentials-keepassxc` peer, so an install could not resolve it.
+  This version carries the renamed `@astra-lab-group/astra-dsh-vault-keepassxc`
+  peer, and the peer ranges are carets instead of exact pins so the packages
+  can move together.
+
 ## [0.1.0-alpha.2] — 2026-12-19
 
 ### Changed
